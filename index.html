@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог фильмов</title>
+    <link href="https://unpkg.com/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://unpkg.com/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <style>
+        .carousel-item img {
+            height: 500px;
+            min-height: 500px;
+
+            max-height: 500px;
+            min-width: 100%;
+        }
+
+        .card img {
+            max-height: 150px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+
+<body class="container">
+    <nav class="navbar navbar-expand-lg bg-light navbar-light px-2">
+        <a class="navbar-brand" href="#">MoviepleX</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Главная</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Каталог</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="resources/images/violet.webp" class="d-block mx-auto w-auto" alt="Вайолет Эвергарден">
+            </div>
+            <div class="carousel-item">
+                <img src="resources/images/frozen.jpg" class="d-block mx-auto w-auto h-auto" alt="Холодное сердце">
+            </div>
+            <div class="carousel-item">
+                <img src="resources/images/spiderman.jpg" class="d-block mx-auto w-auto" alt="Человек паук">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Предыдущий</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Следующий</span>
+        </button>
+    </div>
+
+    <!--Контент-->
+    <div class="container py-2 px-0">
+        <div class="row gx-5">
+            <!--Левый блок-->
+            <div class="col-lg-3 ">
+                <!--Левый верхний блок-->
+                <div class=" mb-4">
+                    <div
+                        class="d-flex h-100 flex-column flex-column-reverse flex-lg-row flex-lg-grow-1 justify-content-center align-items-center">
+                        <div class="w-100 d-flex flex-column pb-1">
+                            <h3 class="h5 mb-2">Босс-молокосос 2</h3>
+                            <p class=" flex-grow-1 mb-3">Продолжение семейной мультипликационной
+                                комедии о высокоинтеллектуальных младенцах – сотрудниках небесной корпорации по
+                                «производству и выпуску» детей. Умники в пеленках, лишенные детства, вновь
+                                внедряются в обычные семьи.</p>
+                            <button class="btn btn-primary">Подробнее</button>
+                        </div>
+                        <div class="me-1">
+                            <img src="resources/images/boss-molokosos.jpg" class="w-100 h-100" alt="Босс-молокосос 2">
+                        </div>
+                    </div>
+                </div>
+
+                <!--Левый нижний блок-->
+                <div class=" mb-4">
+                    <div
+                        class="d-flex h-100 flex-column flex-column-reverse flex-lg-row flex-lg-grow-1 justify-content-center align-items-center">
+                        <div class="w-100 d-flex flex-column pb-1">
+                            <h3 class="h5 mb-2">Это всё он</h3>
+                            <p class="flex-grow-1 mb-3">Популярная старшеклассница и влиятельный
+                                блогер Пэджетт Сойер переживает унизительное расставание со своим парнем в прямом
+                                эфире в социальных сетях. Чтобы восстановить свою репутацию и спасти контракты c
+                                подругами она устраивает пари на</p>
+                            <button class="btn btn-primary">Подробнее</button>
+                        </div>
+                        <div class="me-1">
+                            <img src="resources/images/he-is-all-that.jpg" class="w-100 h-100" alt="Это всё он">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!--Центральный блок-->
+            <div class="col-lg-6 col-md-12">
+                <div class="card border border-black mb-4">
+                    <div class="card-body d-flex flex-column">
+                        <h2 class="card-title text-center mb-3">Мулан</h2>
+                        <p class="card-text flex-grow-1">Изданный императором Китая указ о призыве на службу в
+                            Имперской армии одного мужчины из каждой семьи для защиты страны от северных захватчиков
+                            вдохновляет Мулан, старшую дочь почетного воина, занять в войсках место своего больного
+                            отца. Маскируясь под мужчину, девушка подвергается испытаниям на каждом шагу, проявляя
+                            свои внутреннюю силу и истинный потенциал.</p>
+                        <a href="#" class="text-danger text-decoration-underline mt-auto text-end">Подробнее...</a>
+                    </div>
+                </div>
+
+                <!--Три фильма-->
+                <div class="row g-2 movie-row">
+                    <div class="col-lg-4">
+                        <div class="card h-100 border-primary">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="h5 card-title text-center mb-2">Форд против феррари</h3>
+                                <p class="card-text movie-description flex-grow-1">В начале 1960-х Генри Форд II
+                                    принимает решение улучшить имидж компании и сменить курс на производство более
+                                    модных автомобилей. После неудавшейся попытки купить практически банкрота
+                                    Ferrari</p>
+                                <div class="text-center mt-2">
+                                    <img src="resources/images/fordvsferrari.jpg" class="img-fluid rounded"
+                                        style="max-height: 150px; object-fit: contain;" alt="Форд против Феррари">
+                                </div>
+                                <a href="#"
+                                    class="mt-2 text-danger text-decoration-underline align-self-end">Подробнее...</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <div class="card h-100 border-warning">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="h5 card-title text-center mb-2">Семья шпиона: Код «белый»</h3>
+                                <p class="card-text movie-description">Секретный агент Лойд Форджер
+                                    узнаёт, что его могут отстранить от выполнения текущей миссии. Чтобы остаться в
+                                    строю, его приёмная дочь Аня должна заработать достаточное количество звёзд
+                                </p>
+                                <div class="text-center mt-2">
+                                    <img src="resources/images/spyxfamily.webp" class="img-fluid rounded"
+                                        style="max-height: 150px; object-fit: contain;" alt="Семья шпиона: Код «белый»">
+                                </div>
+                                <a href="#"
+                                    class="mt-2 text-danger text-decoration-underline align-self-end">Подробнее...</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <div class="card h-100 border-danger">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="h5 card-title text-center mb-2">Кей-поп-охотницы на демонов</h3>
+                                <p class="card-text movie-description">С древних времён девушки с
+                                    необычными голосами охраняют людей от демонов: пением устанавливают защитный
+                                    барьер, чтобы зло не проникло в наш мир. Такова миссия
+                                </p>
+                                <div class="text-center mt-2">
+                                    <img src="resources/images/kpopdemonhunters.webp" class="img-fluid rounded"
+                                        style="max-height: 150px; object-fit: contain;"
+                                        alt="Кей-поп-охотницы на демонов">
+                                </div>
+                                <a href="#"
+                                    class="mt-2 text-danger text-decoration-underline align-self-end">Подробнее...</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!--Правый блок-->
+            <div class="col-lg-3 col-md-6 ">
+                <!--Правый верхний блок-->
+                <div class=" mb-4">
+                    <div
+                        class="d-flex h-100 flex-column flex-lg-row flex-lg-grow-1 justify-content-center align-items-center">
+                        <div class="me-1">
+                            <img src="resources/images/jobs-imperia.jpg" class="w-100 h-100" alt="Джобс">
+                        </div>
+                        <div class="w-100 d-flex flex-column pb-1">
+                            <h3 class="h5 mb-2">Джобс: Империя соблазна</h3>
+                            <p class="flex-grow-1 mb-3">Фильм охватывает период жизни Стива Джобса
+                                с 1974 по 2001 год. История начинается с его студенческих лет в Рид-колледже,
+                                показывает его эксперименты и путешествие в Индию</p>
+                            <button class="btn btn-primary">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!--Правый нижний блок-->
+                <div class=" mb-4">
+                    <div
+                        class="d-flex h-100 flex-column flex-lg-row flex-lg-grow-1 justify-content-center align-items-center">
+                        <div class="me-1">
+                            <img src="resources/images/kingsman.jpg" class="w-100 h-100" alt="Кингсмэн">
+                        </div>
+                        <div class="w-100 d-flex flex-column pb-1">
+                            <h3 class="h5 mb-2">Kingsman: Секретная служба</h3>
+                            <p class="flex-grow-1 mb-3">Эггси - молодой парень, который прошел
+                                службу в морской пехоте и имеет очень высокий уровень интеллекта. Он мог бы добиться
+                                многого, но выбрал другой путь и стал мелким преступником. Однажды он знакомится с
+                                Гарри Хартом, которому его отец когда-то спас жизнь.</p>
+                            <button class="btn btn-primary">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--Футтер-->
+    <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+        <div class="col-md-4 d-flex align-items-center">
+            <a href="/" class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none" aria-label="MoviepleX">
+                <img src="resources/images/logo.png" class="me-2" width="30" height="24" alt="Logo" loading="lazy">
+            </a>
+            <span class="mb-3 mb-md-0 text-body-secondary">Федосейкин Н.Д Б9123-09.03.04</span>
+        </div>
+        <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+            <li class="ms-3">
+                <a class="text-body-secondary" href="https://telegram.org" target="_blank" aria-label="Telegram">
+                    <i class="bi bi-telegram" style="font-size: 24px;"></i>
+                </a>
+            </li>
+            <li class="ms-3">
+                <a class="text-body-secondary" href="https://github.com" target="_blank" aria-label="GitHub">
+                    <i class="bi bi-github" style="font-size: 24px;"></i>
+                </a>
+            </li>
+        </ul>
+    </footer>
+
+</body>
+
+</html>
